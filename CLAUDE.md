@@ -52,7 +52,7 @@ elite-self/
 12. **Footer** — logo + copyright
 
 ## Key Links
-- **Primary CTA**: `https://calendly.com/eliteselfcoaching/performance-os`
+- **Primary CTA**: `https://calendly.com/eliteselfcoaching/os`
 - All CTAs point to that same Calendly URL
 
 ## JavaScript (inline, bottom of file)

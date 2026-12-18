@@ -1363,6 +1363,21 @@
     letter-spacing: 0.05em;
   }
 
+  .footer-meta {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .footer-privacy {
+    font-size: 0.75rem;
+    color: var(--gray);
+    letter-spacing: 0.05em;
+    text-decoration: none;
+  }
+
+  .footer-privacy:hover { color: var(--green-accent); }
+
   /* ANIMATIONS */
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(24px); }
@@ -1405,6 +1420,7 @@
     .offer-inner { padding: 36px 28px; }
     .hero-stats { gap: 32px; }
     footer { flex-direction: column; gap: 16px; text-align: center; }
+    .footer-meta { flex-direction: column; gap: 10px; }
     .testimonials { padding: 70px 0; }
     .testimonials-header { padding: 0 24px; margin-bottom: 32px; }
     .testimonials-track { padding: 0 24px 24px; gap: 16px; }
@@ -2350,7 +2366,10 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo"><span style="color:var(--green-accent)">EliteSelf</span><span style="color:var(--white)"> Coaching</span></div>
-  <div class="footer-copy">© 2026 <span style="color:var(--green-accent)">EliteSelf</span><span style="color:var(--white)"> Coaching</span>. All rights reserved.</div>
+  <div class="footer-meta">
+    <div class="footer-copy">© 2026 <span style="color:var(--green-accent)">EliteSelf</span><span style="color:var(--white)"> Coaching</span>. All rights reserved.</div>
+    <a class="footer-privacy" href="/privacy-policy">Privacy Policy</a>
+  </div>
 </footer>
 
 <script>
